@@ -1,0 +1,6 @@
+[
+  { "name": "1-start.jpg", "query": "?shot=start&seed=7", "label": "title screen" },
+  { "name": "2-flip.jpg",  "query": "?shot=flip&seed=7",  "label": "gravity flipped mid-air" },
+  { "name": "3-play.jpg",  "query": "?shot=event&seed=7", "label": "a world event banner mid-run" },
+  { "name": "4-end.jpg",   "query": "?shot=end&seed=7",   "label": "the ember ending" }
+]

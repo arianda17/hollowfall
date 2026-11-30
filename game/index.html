@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hollowfall — an upside-down voxel mine</title>
+<style>
+  /* The hollow owns the window; the canvas letterboxes inside it. */
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0e16; }
+  #game {
+    position: fixed; inset: 0; width: 100%; height: 100%;
+    object-fit: contain; display: block; touch-action: none; cursor: crosshair;
+  }
+  /* A single quiet line while the modules load, gone the moment the first frame paints. */
+  #boot {
+    position: fixed; left: 0; right: 0; bottom: 14px; text-align: center; pointer-events: none;
+    font: 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #5f6f88;
+    transition: opacity 600ms ease;
+  }
+  #boot.done { opacity: 0; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Hollowfall: mine both shelves of a hollow island, flip gravity with F and bring up all eight shards"></canvas>
+<div id="boot" role="status">Hollowfall — gravity flips. F flips.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
